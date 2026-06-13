@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "swingsync",
+  "version": "1.0.0",
+  "name": "SwingSync",
+  "description": "Competitive attack cooldown HUD for PvP.",
+  "authors": ["Muhammad Umair"],
+  "license": "All Rights Reserved",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.muhammadumair.swingsync.SwingSyncClient"
+    ],
+    "modmenu": [
+      "com.muhammadumair.swingsync.SwingSyncModMenu"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "fabric-api": "*",
+    "minecraft": "~1.21",
+    "java": ">=21",
+    "cloth-config": "*",
+    "modmenu": "*"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "key.category.swingsync": "SwingSync",
+  "key.swingsync.open_config": "Open Settings",
+
+  "text.autoconfig.swingsync.title": "SwingSync Settings",
+
+  "text.autoconfig.swingsync.option.enabled": "Enable Mod",
+  "text.autoconfig.swingsync.option.barPosition": "Bar Position",
+  "text.autoconfig.swingsync.option.readyFlash": "Ready Flash Effect",
+  "text.autoconfig.swingsync.option.showSegments": "Segmented Bar",
+
+  "text.autoconfig.swingsync.option.enabled.tooltip": "Turn the cooldown bar on or off",
+  "text.autoconfig.swingsync.option.barPosition.tooltip": "Where to display the cooldown bar on screen",
+  "text.autoconfig.swingsync.option.readyFlash.tooltip": "Flash the screen edges when your attack is fully charged",
+  "text.autoconfig.swingsync.option.showSegments.tooltip": "Show the bar as separate segments or as one solid bar"
+}
